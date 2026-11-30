@@ -1,0 +1,20 @@
+# Binary & release artifacts (không đưa lên GitHub)
+rel_backend_20261022
+rel_backend
+rel/
+*.zip
+*.db
+*.db-*
+*.log
+*.pcap
+
+# Dữ liệu phân tích sinh ra
+analysis/
+pages/
+search_index.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
